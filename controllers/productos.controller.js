@@ -16,7 +16,7 @@ const listarProductos = (req, res) => {
 const registrarProducto = (req, res) => {
     const { idmarca, descripcion, precio, stock, garantia } = req.body;
 
-    if (!idmarca || !descripcion || precio == null || stock == null || garantia == null) {
+    if (!idmarca == null || !descripcion || precio == null || stock == null || garantia == null) {
         return res.status(400).send({
             success: false,
             message: 'Todos los campos son obligatorios'

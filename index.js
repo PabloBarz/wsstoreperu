@@ -2,6 +2,7 @@ const express = require("express");
 const bodyParser = require("body-parser");
 
 const app = express();
+app.use(bodyParser.json());
 
 const marcaRoutes = require('./routes/marcas.routers');
 const productoRoutes = require('./routes/productos.router');
@@ -9,7 +10,6 @@ const productoRoutes = require('./routes/productos.router');
 app.use(marcaRoutes);
 app.use(productoRoutes);
 
-app.use(bodyParser.json());
 
 const PORT = 3000;
 
